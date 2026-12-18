@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sprint-stack",
+  "version": "0.1.0",
+  "description": "Sprint Stack: Agent Skills for designing and building lightweight tools fast \u2014 idea, a single-file roadmap, one file per module (architecture, design system, users, roles, security first), build per module, deploy, and security audit. Install once at user scope; each tool keeps its own docs/lean.",
+  "author": {
+    "name": "Yash Patel"
+  },
+  "homepage": "https://github.com/curiyashman/sprint-stack",
+  "repository": "https://github.com/curiyashman/sprint-stack",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "sprint-stack",
+    "internal-tools",
+    "roadmap",
+    "modules",
+    "development",
+    "deployment",
+    "security",
+    "agent-skills",
+    "lean"
+  ]
+}
